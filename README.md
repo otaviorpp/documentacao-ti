@@ -1,0 +1,11 @@
+# Documentação de TI
+
+Guias curtos para tarefas de infraestrutura, escritos para serem seguidos no dia. Cada um diz quando usar, o passo a passo e como saber se deu certo.
+
+| Guia | Quando usar |
+|---|---|
+| [Teste de restauração de backup](backup/teste-de-restauracao.md) | Todo mês, e depois de mudar servidor, banco ou programa de backup |
+
+Os scripts que acompanham os guias ficam em [automacoes-ti](https://github.com/otaviorpp/automacoes-ti).
+
+Os guias são modelos: ajuste nomes, prazos e responsáveis à sua empresa. Escritos com ajuda de IA (Claude Code).
