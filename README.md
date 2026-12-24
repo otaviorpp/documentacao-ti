@@ -5,6 +5,7 @@ Guias curtos para tarefas de infraestrutura, escritos para serem seguidos no dia
 | Guia | Quando usar |
 |---|---|
 | [Teste de restauração de backup](backup/teste-de-restauracao.md) | Todo mês, e depois de mudar servidor, banco ou programa de backup |
+| [Queda de rede](rede/queda-de-rede.md) | Quando a internet, um sistema ou um setor inteiro para |
 
 Os scripts que acompanham os guias ficam em [automacoes-ti](https://github.com/otaviorpp/automacoes-ti).
 
