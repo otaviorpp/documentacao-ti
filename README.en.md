@@ -9,6 +9,7 @@ Short guides for infrastructure tasks, written to be followed on the day. Each o
 | [Backup restore test](backup/teste-de-restauracao.md) | Every month, and after changing the server, database or backup software |
 | [Network outage](rede/queda-de-rede.md) | When the internet, a system or a whole department stops |
 | [Full disk](servidores/disco-cheio.md) | When a server runs out of space or is close to it |
+| [Ticket record](atendimento/registro-de-chamado.md) | When opening, escalating or closing a ticket |
 
 The scripts that go with the guides are in [automacoes-ti](https://github.com/otaviorpp/automacoes-ti/blob/main/README.en.md).
 
